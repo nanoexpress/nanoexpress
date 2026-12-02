@@ -1,4 +1,7 @@
+skip_lfs: true
+
 pre-commit:
+  parallel: true
   commands:
     biome:
       glob: "*.{js,mjs,cjs,ts,mts,cts,json,jsonc}"
@@ -7,6 +10,7 @@ pre-commit:
     rumdl:
       glob: "*.md"
       run: bunx rumdl check {staged_files}
+      stage_fixed: true
 
 commit-msg:
   commands:
@@ -14,6 +18,7 @@ commit-msg:
       run: bunx commitlint --edit {1}
 
 pre-push:
+  parallel: true
   commands:
     lint:
       run: bun run lint
