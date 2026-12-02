@@ -56,7 +56,7 @@
     "@commitlint/config-conventional": "^21.2.3",
     "@ls-lint/ls-lint": "^2.3.1",
     "@types/cookie": "~1.0.0",
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.11",
     "commitlint-config-airlight": "^6.0.5",
     "lefthook": "^2.2.1",
     "release-me-sh": "^0.12.3",
