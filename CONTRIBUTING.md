@@ -23,6 +23,7 @@ Before you submit your Pull Request (PR) consider the following guidelines:
 
 - Search [GitHub](https://github.com/nanoexpress/nanoexpress/pulls) for an open or closed PR
   that relates to your submission. You don't want to duplicate effort.
+
 - Make your changes in a new git branch:
 
   ```shell
@@ -44,9 +45,11 @@ Before you submit your Pull Request (PR) consider the following guidelines:
   ```
 
 - In GitHub, send a pull request to `nanoexpress/nanoexpress:master`.
+
 - If we suggest changes then:
 
   - Make the required updates.
+
   - Rebase your branch and force push to your GitHub repository (this will update your Pull Request):
 
     ```shell
