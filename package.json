@@ -53,7 +53,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.8",
     "@commitlint/cli": "^21.2.3",
-    "@commitlint/config-conventional": "^21.2.3",
+    "@commitlint/config-conventional": "^21.3.0",
     "@ls-lint/ls-lint": "^2.3.1",
     "@types/cookie": "~1.0.0",
     "@types/node": "^26.6.4",
