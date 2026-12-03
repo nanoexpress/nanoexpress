@@ -60,7 +60,7 @@
     "commitlint-config-airlight": "^6.0.5",
     "lefthook": "^2.2.4",
     "release-me-sh": "^0.12.3",
-    "rumdl": "^0.3.9",
+    "rumdl": "^0.3.10",
     "typescript": "^7.0.2"
   },
   "packageManager": "bun@1.4.4"
