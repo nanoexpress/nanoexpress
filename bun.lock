@@ -21,7 +21,7 @@
         "commitlint-config-airlight": "^6.0.5",
         "lefthook": "^2.3.1",
         "release-me-sh": "^0.12.3",
-        "rumdl": "^0.3.10",
+        "rumdl": "^0.3.11",
         "typescript": "^7.0.2",
       },
     },
@@ -97,19 +97,19 @@
 
     "@ls-lint/ls-lint": ["@ls-lint/ls-lint@2.3.2", "", { "os": [ "linux", "win32", "darwin", ], "cpu": [ "x64", "arm64", "s390x", ], "bin": { "ls-lint": "bin/cli.js" } }, "sha512-8GPo2oRjpEEX/soVzWqb692mwrt9iKs3Z9xK7abSonyizmSVsdLwSQWS4OmqPIwwKdungwhNkzsmPwNFg9gSgg=="],
 
-    "@rumdl/cli-darwin-arm64": ["@rumdl/cli-darwin-arm64@0.3.10", "", { "os": "darwin", "cpu": "arm64" }, "sha512-Nstp8C+rn3TTrTa2e6KXBPDdZsNWE4zMD1RJV9yFRPHh/AXypd84buHrfeswbneP5QtF38lwQK/mxMLWDm54RA=="],
+    "@rumdl/cli-darwin-arm64": ["@rumdl/cli-darwin-arm64@0.3.11", "", { "os": "darwin", "cpu": "arm64" }, "sha512-+aUC2Mtz1mmBxrlng5qJcp6HBK3ZsIJhPRIHwGX+9IGYmcLjBTHt4uHSRSzg8xuz9TN8LiJa/pfgznk3lcXGPw=="],
 
-    "@rumdl/cli-darwin-x64": ["@rumdl/cli-darwin-x64@0.3.10", "", { "os": "darwin", "cpu": "x64" }, "sha512-M2tNkUVWECrHfHKv3SYrSomrFwvpw1eTzfoQwI901jFDTfKffjnV22L0YRRis2bb2X9YYYC+iFTW98dKmVuHGw=="],
+    "@rumdl/cli-darwin-x64": ["@rumdl/cli-darwin-x64@0.3.11", "", { "os": "darwin", "cpu": "x64" }, "sha512-N7MdfU0TvVE91QzxLTp/nyeX2t2PuAGcQN5wXHAFKWp++z0meIPJ8Vx/qL7D8Ydb760HMyhM+dxp7RypE+dzPg=="],
 
-    "@rumdl/cli-linux-arm64": ["@rumdl/cli-linux-arm64@0.3.10", "", { "os": "linux", "cpu": "arm64" }, "sha512-oCHFBpWI5oma0/Jd2qyDxKTluZySnJwc0a+b0vy19WRh6fJ+e9vFlO9aoT8p/2plb2oh/z2ItMawr0RHItoWbw=="],
+    "@rumdl/cli-linux-arm64": ["@rumdl/cli-linux-arm64@0.3.11", "", { "os": "linux", "cpu": "arm64" }, "sha512-/09NUKvr7Oa8PcBC1/ifg6NMVo/X2SDuJMc5Mik3LGWV6sfbC1P2FBj1dwtatoFgcgAJZOm/DmJYHoWHS+qkCQ=="],
 
-    "@rumdl/cli-linux-arm64-musl": ["@rumdl/cli-linux-arm64-musl@0.3.10", "", { "os": "linux", "cpu": "arm64" }, "sha512-n2gYe/ru2rVLsVEVHTNgotq0FK+9b2U8Ak9inWtFFlX4PkL4md42BBHYm9rFGnLE8kf8uOpjHF+uBntPf+FgSg=="],
+    "@rumdl/cli-linux-arm64-musl": ["@rumdl/cli-linux-arm64-musl@0.3.11", "", { "os": "linux", "cpu": "arm64" }, "sha512-J9GQtv7aYUTcMANasouq0xO+vNFbPGh8k7WaoeRKVpysXpUUFST3jaKenzvX4a+7NGGsajQF2VNMczbQj5sdwg=="],
 
-    "@rumdl/cli-linux-x64": ["@rumdl/cli-linux-x64@0.3.10", "", { "os": "linux", "cpu": "x64" }, "sha512-TB6zZM9VQjpzJstyZY3mVRb4AzjsdO8XztoI/HRdoCoqGvVXGCkV8EcrvyHbteOAhhIWj5W0njiQbyphWpzDRg=="],
+    "@rumdl/cli-linux-x64": ["@rumdl/cli-linux-x64@0.3.11", "", { "os": "linux", "cpu": "x64" }, "sha512-dTrhrh98AljxDXc5nCSqa9PSBJacKzI+O+OZd1ic/wmliFq54Fk7hEF0/9JRROgXCe/XIpevvkzZ9WljNDxoCQ=="],
 
-    "@rumdl/cli-linux-x64-musl": ["@rumdl/cli-linux-x64-musl@0.3.10", "", { "os": "linux", "cpu": "x64" }, "sha512-JTr2v8CKhCPgzsN58bDsgojwaOOw6hOEpSgFA0N6nmszzt2YQujOCGxBfV4dDdp5Mk7Rj5g2+qY7eQhVW/sSLg=="],
+    "@rumdl/cli-linux-x64-musl": ["@rumdl/cli-linux-x64-musl@0.3.11", "", { "os": "linux", "cpu": "x64" }, "sha512-Cc7Lbz9yQ1bcjmlOzzRZ5f3fCqFxAPzqUsbF0wcR/c3nFbKxptpCepqv6t9Fh+wphOXuAGilD8VxMi8Wqcr+Zw=="],
 
-    "@rumdl/cli-win32-x64": ["@rumdl/cli-win32-x64@0.3.10", "", { "os": "win32", "cpu": "x64" }, "sha512-dvMNj8LPbg4dYntZEMTo0jCJWczcbe05ThOL5PW3Eh10skkabObb48IYs/UBcyMs044mdnt3ztB4zSBwSjmr6w=="],
+    "@rumdl/cli-win32-x64": ["@rumdl/cli-win32-x64@0.3.11", "", { "os": "win32", "cpu": "x64" }, "sha512-fkSuvPcfI0P/itPVzFJZqut0zNabGQ2msCcAp4F3S4R1pgVXjGxagjJGCCgX+kdQmuHmWbEH7VxRKECSK+igag=="],
 
     "@simple-libs/child-process-utils": ["@simple-libs/child-process-utils@2.0.0", "", { "dependencies": { "@simple-libs/stream-utils": "^2.0.0" } }, "sha512-dvNoRKLijXnD0XoJAz94pbNuB5GQgDr55UhpSPhffDkTT0Cmcqh9jSCOtwfT2d4H6MI9E7c4SgtMuJXZ6F3c6A=="],
 
@@ -281,7 +281,7 @@
 
     "resolve-from": ["resolve-from@5.0.0", "", {}, "sha512-qYg9KP24dD5qka9J47d0aVky0N+b4fTU89LN9iDnjB5waksiC49rvMB0PrUJQGoTmH50XPiqOvAjDfaijGxYZw=="],
 
-    "rumdl": ["rumdl@0.3.10", "", { "optionalDependencies": { "@rumdl/cli-darwin-arm64": "0.3.10", "@rumdl/cli-darwin-x64": "0.3.10", "@rumdl/cli-linux-arm64": "0.3.10", "@rumdl/cli-linux-arm64-musl": "0.3.10", "@rumdl/cli-linux-x64": "0.3.10", "@rumdl/cli-linux-x64-musl": "0.3.10", "@rumdl/cli-win32-x64": "0.3.10" }, "bin": { "rumdl": "bin/rumdl" } }, "sha512-FCmq4z1flvOEe+rKuA6/Z9TNKieKR3Zs10Lj54saCw64Ae8R3krQrIXe3LjdCOkocI4GnAmpMb8w5QJGLUatqw=="],
+    "rumdl": ["rumdl@0.3.11", "", { "optionalDependencies": { "@rumdl/cli-darwin-arm64": "0.3.11", "@rumdl/cli-darwin-x64": "0.3.11", "@rumdl/cli-linux-arm64": "0.3.11", "@rumdl/cli-linux-arm64-musl": "0.3.11", "@rumdl/cli-linux-x64": "0.3.11", "@rumdl/cli-linux-x64-musl": "0.3.11", "@rumdl/cli-win32-x64": "0.3.11" }, "bin": { "rumdl": "bin/rumdl" } }, "sha512-oNk9mTaHZagORtQeNv4vaHZ7jPEcWbIy3IaQnsQIh5+GNvSe/eXy5BNYbGqfkVDn14rJxRzCr7+62CmTYq7bzA=="],
 
     "semver": ["semver@7.8.5", "", { "bin": { "semver": "bin/semver.js" } }, "sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA=="],
 
