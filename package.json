@@ -58,7 +58,7 @@
     "@types/cookie": "~1.0.0",
     "@types/node": "^26.6.12",
     "commitlint-config-airlight": "^6.0.5",
-    "lefthook": "^2.3.2",
+    "lefthook": "^2.3.3",
     "release-me-sh": "^0.12.3",
     "rumdl": "^0.4.1",
     "typescript": "^7.0.2"
